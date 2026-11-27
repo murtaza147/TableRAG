@@ -6,3 +6,6 @@
 
 # Dataset files
 *.parquet
+
+# Environment variables
+.env
