@@ -1,0 +1,60 @@
+id,qtype,answer_type,needs_cell_retrieval,question,answer
+tq-001,lookup,number,True,"What is the recorded age of ""Hansen, Mr. Henrik Juul""?",26.0
+tq-002,lookup,number,True,"What fare did ""Asplund, Mr. Carl Oscar Vilhelm Gustafsson"" pay?",31.3875
+tq-003,lookup,category,True,"Which cabin is listed for ""Hays, Mr. Charles Melville""?",B69
+tq-004,lookup,category,True,"What is the ticket number of ""Cribb, Miss. Laura Alice""?",371362
+tq-005,lookup,category,True,"At which port (C, Q or S) did ""Barry, Miss. Julia"" embark?",Q
+tq-006,lookup,number,True,"Which passenger class (1, 2 or 3) was ""Chronopoulos, Mr. Apostolos"" in?",3
+tq-007,lookup,category,True,"Which lifeboat was ""Eustis, Miss. Elizabeth Mussey"" in?",4
+tq-008,boolean,boolean,True,"Did ""Webber, Miss. Susan"" survive? Answer Yes or No.",Yes
+tq-009,boolean,boolean,True,"Did ""Sage, Miss. Stella Anna"" survive? Answer Yes or No.",No
+tq-010,boolean,boolean,True,"Was ""Blank, Mr. Henry"" in first class? Answer Yes or No.",Yes
+tq-011,boolean,boolean,True,"Was ""Abbing, Mr. Anthony"" in first class? Answer Yes or No.",No
+tq-012,boolean,boolean,True,"Did ""Peacock, Mrs. Benjamin (Edith Nile)"" have any parents or children aboard? Answer Yes or No.",Yes
+tq-013,boolean,boolean,True,"Did ""Canavan, Miss. Mary"" have any parents or children aboard? Answer Yes or No.",No
+tq-014,count,number,False,How many passengers are in the table?,1309
+tq-015,count,number,False,How many passengers survived?,500
+tq-016,count,number,False,How many female passengers survived?,339
+tq-017,count,number,False,How many male passengers were in third class?,493
+tq-018,count,number,False,How many passengers with a recorded age were younger than 10?,82
+tq-019,count,number,False,How many passengers paid a fare above 100?,84
+tq-020,count,number,False,How many passengers have a cabin recorded?,295
+tq-021,count,number,False,How many passengers had at least one parent or child aboard?,307
+tq-022,count,number,False,How many first-class passengers survived?,200
+tq-023,count,number,False,How many female passengers in third class survived?,106
+tq-024,count,number,True,How many passengers embarked at port C?,270
+tq-025,count,number,False,How many passengers have no recorded age?,263
+tq-026,count,number,False,How many passengers have a recorded body number?,121
+tq-027,aggregate,number,False,What is the average age of all passengers with a recorded age? Round to 2 decimal places.,29.88
+tq-028,aggregate,number,False,What is the median age of all passengers with a recorded age?,28.0
+tq-029,aggregate,number,False,What is the highest fare paid by any passenger?,512.3292
+tq-030,aggregate,number,False,What is the average fare paid by first-class passengers? Round to 2 decimal places.,87.51
+tq-031,aggregate,number,False,What is the average fare paid by third-class passengers? Round to 2 decimal places.,13.3
+tq-032,aggregate,number,False,"What is the total number of siblings and spouses aboard, summed over all passengers?",653
+tq-033,aggregate,number,False,What is the average age of the passengers who survived? Round to 2 decimal places.,28.92
+tq-034,aggregate,number,False,What is the average age of the female passengers? Round to 2 decimal places.,28.69
+tq-035,aggregate,number,True,What is the total fare paid by passengers who embarked at port Q? Round to 2 decimal places.,1526.31
+tq-036,extreme,category,False,What is the name of the oldest passenger?,"Barkworth, Mr. Algernon Henry Wilson"
+tq-037,extreme,category,False,What is the name of the youngest passenger?,"Dean, Miss. Elizabeth Gladys 'Millvina'"
+tq-038,extreme,number,False,How many passengers paid the highest fare in the table?,4
+tq-039,extreme,number,False,What is the largest number of siblings or spouses any single passenger had aboard?,8
+tq-040,groupby,category,False,"Which embarkation port (C, Q or S) had the most passengers?",S
+tq-041,groupby,number,False,"Which passenger class (1, 2 or 3) had the highest survival rate?",1
+tq-042,groupby,number,False,"Which passenger class (1, 2 or 3) had the most survivors?",1
+tq-043,groupby,category,False,"Which sex had the higher average fare, male or female?",female
+tq-044,groupby,category,False,"Which embarkation port (C, Q or S) had the highest survival rate?",C
+tq-045,groupby,number,False,What percentage of female passengers survived? Round to 1 decimal place.,72.7
+tq-046,groupby,number,False,What percentage of male passengers survived? Round to 1 decimal place.,19.1
+tq-047,list,list,False,Which embarkation ports had more than 200 passengers? List the port letters separated by commas.,"[""C"", ""S""]"
+tq-048,list,list,False,Which passenger classes had more than 300 passengers? List the class numbers separated by commas.,"[""1"", ""3""]"
+tq-049,cell_match,number,True,How many passengers list Montreal in their home destination?,24
+tq-050,cell_match,number,True,How many passengers list London in their home destination?,44
+tq-051,cell_match,number,True,"How many passengers traveled on ticket ""CA. 2343""?",11
+tq-052,cell_match,number,True,"How many of the passengers on ticket ""CA. 2343"" survived?",0
+tq-053,cell_match,number,True,"How many passengers were assigned cabin ""C23 C25 C27""?",6
+tq-054,cell_match,number,True,How many passengers were in lifeboat 13?,39
+tq-055,cell_match,number,True,How many passengers were in lifeboat C?,38
+tq-056,cell_match,number,True,"How many passengers have ""Master."" in their name?",61
+tq-057,cell_match,number,True,How many passengers have the surname Allison?,4
+tq-058,family,number,True,"How many siblings, spouses, parents and children in total did ""Strom, Mrs. Wilhelm (Elna Matilda Persson)"" have aboard?",2
+tq-059,family,number,True,"How many passengers, including ""Moran, Miss. Bertha"" themselves, traveled on the same ticket?",3
