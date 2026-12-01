@@ -1,0 +1,10 @@
+{
+  "questions": "/Users/murtazaasrani/Library/CloudStorage/OneDrive-TheUniversityofWesternOntario/FW-26-27/CS 4411/Group Project/TableRAG/evaluation/data/titanic_questions.jsonl",
+  "table": "/Users/murtazaasrani/Library/CloudStorage/OneDrive-TheUniversityofWesternOntario/FW-26-27/CS 4411/Group Project/TableRAG/titanic.parquet",
+  "model": "google/gemma-4-31b-it",
+  "temperature": 0.0,
+  "embedding": "qwen3-0.6b",
+  "runs": 1,
+  "rag_k": 20,
+  "max_steps": 10
+}

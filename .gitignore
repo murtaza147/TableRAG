@@ -12,3 +12,6 @@
 
 # Embedding Cache
 .embedding_cache
+
+# Python Cache
+__pycache__/
